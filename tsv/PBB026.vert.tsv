@@ -485,9 +485,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 89-11	BOI093	89	11	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 89-12	BOI093	89	12	professionale	professionale	_	_	_	_	_	linguistic	_	_	_	End=162.935	_	_	_	_
 90-0	BOR031	90	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=163.527	_	_	_	_
-90-1	BOR031	90	1	>okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-90-2	BOR031	90	2	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-90-3	BOR031	90	3	okay<	okay	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4(0)	_	_
+90-1	BOR031	90	1	>okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+90-2	BOR031	90	2	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+90-3	BOR031	90	3	okay<	okay	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4	_	_
 90-4	BOR031	90	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 90-5	BOR031	90	5	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 90-6	BOR031	90	6	avete	avete	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7545,9 +7545,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1265-6	BOI094	1265	6	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1265-7	BOI094	1265	7	propria	propria	_	_	_	_	_	linguistic	_	_	_	End=2533.561	_	_	_	_
 1266-0	BOR031	1266	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=2533.78	_	_	_	_
-1266-1	BOR031	1266	1	>okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-1266-2	BOR031	1266	2	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-1266-3	BOR031	1266	3	okay<	okay	_	_	_	_	_	linguistic	_	_	_	End=2534.591	_	Fast=0-4(0)	_	_
+1266-1	BOR031	1266	1	>okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+1266-2	BOR031	1266	2	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+1266-3	BOR031	1266	3	okay<	okay	_	_	_	_	_	linguistic	_	_	_	End=2534.591	_	Fast=0-4	_	_
 1267-0	BOI094	1267	0	oppure	oppure	_	_	_	_	_	linguistic	_	_	_	Begin=2535.1	_	_	_	_
 1267-1	BOI094	1267	1	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1267-2	BOI094	1267	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

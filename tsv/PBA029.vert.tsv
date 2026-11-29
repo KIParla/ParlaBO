@@ -23,9 +23,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 2-9	BOR028	2	9	tempo	tempo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2-10	BOR028	2	10	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2-11	BOR028	2	11	state	state	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-2-12	BOR028	2	12	>queste	queste	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-2-13	BOR028	2	13	cose	cose	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-2-14	BOR028	2	14	qua<	qua	_	_	_	_	_	linguistic	_	_	_	End=11.69	_	Fast=0-3(0)	_	_
+2-12	BOR028	2	12	>queste	queste	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+2-13	BOR028	2	13	cose	cose	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+2-14	BOR028	2	14	qua<	qua	_	_	_	_	_	linguistic	_	_	_	End=11.69	_	Fast=0-3	_	_
 3-0	BOI114	3	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=12.72	_	_	_	_
 3-1	BOI114	3	1	vivo	vivo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 3-2	BOI114	3	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5362,9 +5362,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 642-8	BOI113	642	8	arrivo	arrivo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 642-9	BOI113	642	9	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 642-10	BOI113	642	10	dire	dire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-642-11	BOI113	642	11	>che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-642-12	BOI113	642	12	sicuramente	sicuramente	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-11(0)	_	_
-642-13	BOI113	642	13	x<	x	_	_	_	_	_	unknown	_	_	Syllables=1	_	_	Fast=0-1(0)	_	_
+642-11	BOI113	642	11	>che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+642-12	BOI113	642	12	sicuramente	sicuramente	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-11	_	_
+642-13	BOI113	642	13	x<	x	_	_	_	_	_	unknown	_	_	Syllables=1	_	_	Fast=0-1	_	_
 642-14	BOI113	642	14	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 642-15	BOI113	642	15	arrivo	arrivo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 642-16	BOI113	642	16	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
