@@ -2377,7 +2377,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 266-11	BOI119	266	11	quartiere	quartiere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 266-12	BOI119	266	12	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 266-13	BOI119	266	13	borgo	borgo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-266-14	BOI119	266	14	>panigale<	panigale	_	_	_	_	_	linguistic	_	_	_	End=830.367	_	Fast=0-8(0)	_	_
+266-14	BOI119	266	14	>panigale<	panigale	_	_	_	_	_	linguistic	_	_	_	End=830.367	_	Fast=0-8	_	_
 267-0	BOI119	267	0	tutti	tutti	_	_	_	_	_	linguistic	_	_	_	Begin=831.233	_	_	_	_
 267-1	BOI119	267	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 267-2	BOI119	267	2	lunedì	lunedì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6461,7 +6461,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 710-1	BOI119	710	1	sa]i	sai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(242)
 710-2	BOI119	710	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 710-3	BOI119	710	3	bolognesi	bolognesi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-710-4	BOI119	710	4	<doc>	doc	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
+710-4	BOI119	710	4	<doc>	doc	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
 710-5	BOI119	710	5	ce	ce	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 710-6	BOI119	710	6	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 710-7	BOI119	710	7	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7804,9 +7804,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 865-19	BOI119	865	19	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 865-20	BOI119	865	20	movimento	movimento	_	_	_	_	_	linguistic	_	_	_	End=2739.608	_	_	_	_
 866-0	BOR037	866	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2739.804	_	_	_	_
-866-1	BOR037	866	1	>sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-866-2	BOR037	866	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-866-3	BOR037	866	3	sì<	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
+866-1	BOR037	866	1	>sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+866-2	BOR037	866	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+866-3	BOR037	866	3	sì<	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
 866-4	BOR037	866	4	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 866-5	BOR037	866	5	secondo	secondo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 866-6	BOR037	866	6	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8157,7 +8157,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 907-8	BOI119	907	8	ho]	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(294)
 907-9	BOI119	907	9	fatta	fatta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 907-10	BOI119	907	10	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-907-11	BOI119	907	11	<millenovecentosessantotto>	millenovecentosessantotto	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-25(0)	_	_
+907-11	BOI119	907	11	<millenovecentosessantotto>	millenovecentosessantotto	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-25	_	_
 907-12	BOI119	907	12	sessantanove	sessantanove	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 907-13	BOI119	907	13	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 907-14	BOI119	907	14	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

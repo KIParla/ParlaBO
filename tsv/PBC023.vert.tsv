@@ -498,7 +498,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 79-0	BOI058	79	0	le	le	_	_	_	_	_	linguistic	_	_	_	Begin=258.829	_	_	_	_
 79-1	BOI058	79	1	due	due	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 79-2	BOI058	79	2	torri	torri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-79-3	BOI058	79	3	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+79-3	BOI058	79	3	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 79-4	BOI058	79	4	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 79-5	BOI058	79	5	è	è	_	_	_	_	_	linguistic	_	_	_	End=260.649	_	_	_	_
 80-0	BOI058	80	0	una	una	_	_	_	_	_	linguistic	_	_	_	Begin=261.321	_	_	_	_
@@ -4611,7 +4611,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 626-15	BOI058	626	15	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 626-16	BOI058	626	16	avevo	avevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 626-17	BOI058	626	17	messe	messe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-626-18	BOI058	626	18	<ventotto>	ventotto	_	_	_	_	_	linguistic	_	_	_	End=2189.67	_	Slow=0-8(0)	_	_
+626-18	BOI058	626	18	<ventotto>	ventotto	_	_	_	_	_	linguistic	_	_	_	End=2189.67	_	Slow=0-8	_	_
 627-0	BOI058	627	0	perciò	perciò	_	_	_	_	_	linguistic	_	_	_	Begin=2189.811	_	_	_	_
 627-1	BOI058	627	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_
 627-2	BOI058	627	2	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

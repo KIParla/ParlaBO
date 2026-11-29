@@ -1,5 +1,5 @@
 token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
-0-0	BOR003	0	0	<okay>	okay	_	_	_	_	_	linguistic	_	_	_	Begin=1.35|End=2.0	_	Slow=0-4(0)	_	_
+0-0	BOR003	0	0	<okay>	okay	_	_	_	_	_	linguistic	_	_	_	Begin=1.35|End=2.0	_	Slow=0-4	_	_
 1-0	BOR003	1	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=3.89|End=4.39	_	_	_	_
 2-0	BOR003	2	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=4.82|End=5.34	_	_	_	_
 3-0	BOR003	3	0	innanzitutto	innanzitutto	_	_	_	_	_	linguistic	_	_	_	Begin=5.42|End=6.27	_	_	_	_
@@ -99,7 +99,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 30-5	BOI008	30	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 30-6	BOI008	30	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 30-7	BOI008	30	7	cittadini	cittadini	_	_	_	_	_	linguistic	_	_	_	End=48.831	_	_	_	_
-31-0	BOI008	31	0	>direi<	direi	_	_	_	_	_	linguistic	_	_	_	Begin=49.77|End=50.139	_	Fast=0-5(0)	_	_
+31-0	BOI008	31	0	>direi<	direi	_	_	_	_	_	linguistic	_	_	_	Begin=49.77|End=50.139	_	Fast=0-5	_	_
 32-0	BOR003	32	0	migliorato	migliorato	_	_	_	_	_	linguistic	_	_	_	Begin=51.39|End=52.115	_	_	_	_
 33-0	BOI008	33	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=52.115	_	_	_	_
 33-1	BOI008	33	1	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -478,9 +478,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 109-19	BOI007	109	19	(macapuzzua)	macapuzzua	_	_	_	_	_	linguistic	_	_	_	End=198.8	_	_	0-10(0)	_
 110-0	BOR003	110	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=199.11	_	_	_	_
 110-1	BOR003	110	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-110-2	BOR003	110	2	>non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-110-3	BOR003	110	3	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-110-4	BOR003	110	4	sapevo<	sapevo	_	_	_	_	_	linguistic	_	_	_	End=200.12	_	Fast=0-6(0)	_	_
+110-2	BOR003	110	2	>non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+110-3	BOR003	110	3	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+110-4	BOR003	110	4	sapevo<	sapevo	_	_	_	_	_	linguistic	_	_	_	End=200.12	_	Fast=0-6	_	_
 111-0	BOI007	111	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=200.92|End=201.34	_	_	_	_
 112-0	BOI007	112	0	negli	negli	_	_	_	_	_	linguistic	_	_	_	Begin=201.87	_	_	_	_
 112-1	BOI007	112	1	anni:	anni	_	_	_	_	_	linguistic	_	_	_	End=202.58	3x1	_	_	_
@@ -911,7 +911,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 199-9	BOI008	199	9	poc	poc	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
 199-10	BOI008	199	10	mel	mel	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=360.4	_	_	_	_
 200-0	BOR003	200	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=360.55|End=361.027	_	_	_	0-4(48)
-201-0	BOI008	201	0	[>cioè<]	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=360.64|End=361.04	_	Fast=0-4(0)	_	0-4(48)
+201-0	BOI008	201	0	[>cioè<]	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=360.64|End=361.04	_	Fast=0-4	_	0-4(48)
 202-0	BOI008	202	0	ma:le	male	_	_	_	_	_	linguistic	_	_	_	Begin=361.12|End=361.758	1x1	_	_	_
 203-0	BOR003	203	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=361.86	_	_	_	_
 203-1	BOR003	203	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=362.362	_	_	_	_
@@ -936,7 +936,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 208-3	BOI007	208	3	presente	presente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 208-4	BOI007	208	4	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 208-5	BOI007	208	5	studenti	studenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-208-6	BOI007	208	6	[>cioè<]	cioè	_	_	_	_	_	linguistic	_	_	_	End=371.39	_	Fast=0-4(0)	_	0-4(51)
+208-6	BOI007	208	6	[>cioè<]	cioè	_	_	_	_	_	linguistic	_	_	_	End=371.39	_	Fast=0-4	_	0-4(51)
 209-0	BOR003	209	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=371.094|End=371.388	_	_	_	0-2(51)
 210-0	BOI008	210	0	ecco	ecco	_	_	_	_	_	linguistic	_	_	_	Begin=371.62	_	_	_	_
 210-1	BOI008	210	1	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -948,8 +948,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 210-7	BOI008	210	7	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 210-8	BOI008	210	8	circa	circa	_	_	_	_	_	linguistic	_	_	_	End=374.21	_	_	_	_
 211-0	BOI008	211	0	centomila	centomila	_	_	_	_	_	linguistic	_	_	_	Begin=374.6|End=375.41	_	_	_	_
-212-0	BOI008	212	0	# >(beh	beh	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=376.84	_	Fast=0-3(0)	0-3(0)	_
-212-1	BOI008	212	1	so)<	so	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	Fast=0-2(0)	0-2(0)	_
+212-0	BOI008	212	0	# >(beh	beh	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=376.84	_	Fast=0-3	0-3(0)	_
+212-1	BOI008	212	1	so)<	so	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	Fast=0-2	0-2(0)	_
 212-2	BOI008	212	2	centomila	centomila	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
 212-3	BOI008	212	3	studenti	studenti	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
 212-4	BOI008	212	4	universita:ri	universitari	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=379.68	9x1	_	_	_
@@ -3395,7 +3395,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 698-0	BOI007	698	0	questo	questo	_	_	_	_	_	linguistic	_	_	_	Begin=1451.48	_	_	_	_
 698-1	BOI007	698	1	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 698-2	BOI007	698	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1452.76	_	_	_	_
-699-0	BOR003	699	0	>[allo]ra<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1452.55|End=1453.05	_	Fast=0-6(0)	_	0-4(173)
+699-0	BOR003	699	0	>[allo]ra<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1452.55|End=1453.05	_	Fast=0-6	_	0-4(173)
 700-0	BOR003	700	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=1453.29	0x1	_	_	_
 700-1	BOR003	700	1	invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 700-2	BOR003	700	2	voi	voi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4125,7 +4125,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 886-0	BOR003	886	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1793.41	_	_	_	_
 886-1	BOR003	886	1	pensate	pensate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 886-2	BOR003	886	2	che	che	_	_	_	_	_	linguistic	_	_	_	End=1794.53	_	_	_	_
-887-0	BOR003	887	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1794.58	_	Fast=0-4(0)	_	_
+887-0	BOR003	887	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1794.58	_	Fast=0-4	_	_
 887-1	BOR003	887	1	sia	sia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 887-2	BOR003	887	2	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 887-3	BOR003	887	3	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

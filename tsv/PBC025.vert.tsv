@@ -182,9 +182,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 38-0	BOI112	38	0	[no]	no	_	_	_	_	_	linguistic	_	_	_	Begin=78.999|End=79.252	_	_	_	0-2(7)
 39-0	BOI112	39	0	sono:	sono	_	_	_	_	_	linguistic	_	_	_	Begin=80.584	3x1	_	_	_
 39-1	BOI112	39	1	dieci	dieci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-39-2	BOI112	39	2	<anni	anni	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
-39-3	BOI112	39	3	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-1(0)	_	_
-39-4	BOI112	39	4	mezzo>	mezzo	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
+39-2	BOI112	39	2	<anni	anni	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4	_	_
+39-3	BOI112	39	3	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-1	_	_
+39-4	BOI112	39	4	mezzo>	mezzo	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	_
 39-5	BOI112	39	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 39-6	BOI112	39	6	abito	abito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 39-7	BOI112	39	7	qua,	qua	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=83.805	_	_	_	_
@@ -418,7 +418,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 82-4	BOR025	82	4	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 82-5	BOR025	82	5	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 82-6	BOR025	82	6	studenti	studenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-82-7	BOR025	82	7	>adesso<	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+82-7	BOR025	82	7	>adesso<	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 82-8	BOR025	82	8	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 82-9	BOR025	82	9	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 82-10	BOR025	82	10	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1738,9 +1738,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 277-0	BOR035	277	0	[si]	si	_	_	_	_	_	linguistic	_	_	_	Begin=629.497	_	_	_	0-2(69)
 277-1	BOR035	277	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 277-2	BOR035	277	2	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-277-3	BOR035	277	3	>invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-277-4	BOR035	277	4	[da	da	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(70)
-277-5	BOR035	277	5	modenese]<	modenese	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	0-8(70)
+277-3	BOR035	277	3	>invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+277-4	BOR035	277	4	[da	da	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	0-2(70)
+277-5	BOR035	277	5	modenese]<	modenese	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8	_	0-8(70)
 277-6	BOR035	277	6	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 277-7	BOR035	277	7	aspettavo	aspettavo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 277-8	BOR035	277	8	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1765,9 +1765,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 280-0	BOR025	280	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=636.496	_	_	_	_
 280-1	BOR025	280	1	[eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(72)
 280-2	BOR025	280	2	(sì)]	sì	_	_	_	_	_	linguistic	_	_	_	End=637.097	_	_	0-2(0)	0-2(72)
-281-0	BOR035	281	0	>[poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=636.797	_	Fast=0-3(0)	_	0-3(72)
-281-1	BOR035	281	1	se]condo	secondo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	0-2(72)
-281-2	BOR035	281	2	me<	me	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
+281-0	BOR035	281	0	>[poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=636.797	_	Fast=0-3	_	0-3(72)
+281-1	BOR035	281	1	se]condo	secondo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	0-2(72)
+281-2	BOR035	281	2	me<	me	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
 281-3	BOR035	281	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 281-4	BOR035	281	4	modena	modena	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 281-5	BOR035	281	5	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7718,7 +7718,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1318-2	BOI112	1318	2	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1318-3	BOI112	1318	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1318-4	BOI112	1318	4	riqualificazione	riqualificazione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1318-5	BOI112	1318	5	<anche>	anche	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
+1318-5	BOI112	1318	5	<anche>	anche	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	_
 1318-6	BOI112	1318	6	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1318-7	BOI112	1318	7	giardini	giardini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1318-8	BOI112	1318	8	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7738,7 +7738,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1321-0	BOR035	1321	0	n[o	no	_	_	_	_	_	linguistic	_	_	_	Begin=2680.099	_	_	_	1-2(374)
 1321-1	BOR035	1321	1	effetti]vamente	effettivamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(374)
 1321-2	BOR035	1321	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1321-3	BOR035	1321	3	>parco<	parco	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
+1321-3	BOR035	1321	3	>parco<	parco	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
 1321-4	BOR035	1321	4	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1321-5	BOR035	1321	5	guasto	guasto	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 1321-6	BOR035	1321	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -8190,7 +8190,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1405-4	BOI112	1405	4	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1405-5	BOI112	1405	5	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1405-6	BOI112	1405	6	fiume	fiume	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1405-7	BOI112	1405	7	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+1405-7	BOI112	1405	7	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 1405-8	BOI112	1405	8	perciò	perciò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1405-9	BOI112	1405	9	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1405-10	BOI112	1405	10	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
