@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:29+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:26+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="PBB004.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="PBB004.mp3" />
     </HEADER>
@@ -8433,7 +8433,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a766" ANNOTATION_REF="a765">
-                <ANNOTATION_VALUE>[sì] (.) &gt;sì sì sì&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì (.)] &gt;sì sì sì&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8773,7 +8773,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1314" ANNOTATION_REF="a1313">
-                <ANNOTATION_VALUE>[io] (.) aiuto infermiera</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[io (.)] aiuto infermiera</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8938,7 +8938,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1426" ANNOTATION_REF="a1425">
-                <ANNOTATION_VALUE>[&gt;noi dobbiam&lt;] (.) prendere tutto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[&gt;noi dobbiam&lt; (.)] prendere tutto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11982,7 +11982,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a220" ANNOTATION_REF="a219">
-                <ANNOTATION_VALUE>[ah centra] (.) c'entra</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ah centra (.)] c'entra</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12107,7 +12107,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a408" ANNOTATION_REF="a407">
-                <ANNOTATION_VALUE>[beh] (.) ma: [(è) l'id]ea gina ma</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[beh (.)] ma: [(è) l'id]ea gina ma</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12642,7 +12642,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a960" ANNOTATION_REF="a959">
-                <ANNOTATION_VALUE>[sì] (.) sì sì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì (.)] sì sì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12837,7 +12837,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1132" ANNOTATION_REF="a1131">
-                <ANNOTATION_VALUE>io sto parlando d[ell'emilia romagna] (.) le città qua attorno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io sto parlando d[ell'emilia romagna (.)] le città qua attorno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13077,7 +13077,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1492" ANNOTATION_REF="a1491">
-                <ANNOTATION_VALUE>[avoglia] (.) sì eh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[avoglia (.)] sì eh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13742,7 +13742,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2232" ANNOTATION_REF="a2231">
-                <ANNOTATION_VALUE>[poi dopo] (.) credo che sia chiuso anche quello &gt;adesso gi[usto&lt;]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[poi dopo (.)] credo che sia chiuso anche quello &gt;adesso gi[usto&lt;]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

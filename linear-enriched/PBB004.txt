@@ -107,7 +107,7 @@ BOI013	[°m:h°]
 BOI013	# [°ma° non] c'entra u covid
 BOI012	ah eh
 BOI013	[non centra]
-BOI012	[ah centra] (.) c'entra
+BOI012	[ah centra (.)] c'entra
 BOI013	no: la: gente ha più paura di uscire (.) di sera
 BOR005	mh
 BOI013	ha più paura
@@ -201,7 +201,7 @@ BOI013	[bologna] è::
 BOR005	[mh]
 BOI013	è una città più piccola:::
 BOI013	di n~ proprio::: in[contri]
-BOI012	[beh] (.) ma: [(è) l'id]ea gina ma
+BOI012	[beh (.)] ma: [(è) l'id]ea gina ma
 BOI013	[sempre]
 BOI013	è l'ambi[ente]
 BOI012	[non hai un t]ermine di confronto >perché non ci sei< non ci sei [mai abit]ata di fatto,
@@ -380,7 +380,7 @@ BOR005	[mhmh]
 BOR005	>e anche< (.) tu l'hai [presa mai]?
 BOI013	[>no no no °no°<]
 BOR005	>però sapevi dell'esistenza della f[univia<]?
-BOI013	[sì] (.) >sì sì sì<
+BOI013	[sì (.)] >sì sì sì<
 BOI013	>vabbè< sempre a piedi °sono andata°
 BOR005	((ride))
 BOI012	ma:: sì ma è:: °s~°
@@ -477,7 +477,7 @@ BOI013	[(levi)] ambula~ ((ride))
 BOR005	>e poi da lì c'è: anche<
 BOR005	da (.) diciamo dal (.) di lato:: c'è anche tutta la vista, su:: [tutta <bologna>]
 BOI013	[>no è bella<]
-BOI012	[sì] (.) sì sì
+BOI012	[sì (.)] sì sì
 BOR005	>che si vede anche l'aeropor[to<],
 BOI013	[sì]
 BOI012	[anche] lo sta~ lo::: lo stadio, vedi sì
@@ -563,7 +563,7 @@ BOR005	sì?
 BOI013	>beh ci[oè enr~<] siamo andati a roma i portici non c'erano
 BOI012	[sì:]
 BOI012	roma
-BOI012	io sto parlando d[ell'emilia romagna] (.) le città qua attorno
+BOI012	io sto parlando d[ell'emilia romagna (.)] le città qua attorno
 BOI013	[xxx]
 BOI012	a ferrara i >portici ci sono<, a
 BOI012	a parma i >portici ci sono<,
@@ -654,7 +654,7 @@ BOI012	è già da un po' di tempo >°che faccio questo lavoro°<
 BOI012	comunque sì monto: monto macchine:: agricole per °e:h°
 BOI012	per la raccolta: delle olive, per la potatura: degli alberi, >quelle cose lì<
 BOR005	invece (.) il tuo lavoro [gina]?
-BOI013	[io] (.) aiuto infermiera
+BOI013	[io (.)] aiuto infermiera
 BOI013	in una rsa
 BOR005	e
 BOR005	tu hai sempre fatto questo la[voro]?
@@ -710,7 +710,7 @@ BOI012	((ride))
 BOI013	e noi [siamo::]
 BOR005	[a::h]
 BOR005	[>e quindi<]
-BOI013	[>noi dobbiam<] (.) prendere tutto
+BOI013	[>noi dobbiam< (.)] prendere tutto
 BOI013	che essendo un'rsa noi dobbiamo prendere tutto
 BOI013	quello che passa il convento
 BOI013	essendo una struttura
@@ -743,7 +743,7 @@ BOI013	no: no °basta° (.) dopo i cinquantanni bisogna stare a <casa>
 BOI013	e farsi la pensione
 BOI013	però questo non si può
 BOR005	e anche tu provi questa fatica nell'andare al lavoro >come dice lei<?
-BOI012	[avoglia] (.) sì eh
+BOI012	[avoglia (.)] sì eh
 BOR005	mh
 BOI013	>[però] quando lavorano sti gio°vani°<
 BOR005	[e]
@@ -1113,7 +1113,7 @@ BOI013	no
 BOI012	>il living non c'è più<
 BOI012	>poi c'era una sala< bingo,
 BOI013	a [corticella]
-BOI012	[poi dopo] (.) credo che sia chiuso anche quello >adesso gi[usto<]
+BOI012	[poi dopo (.)] credo che sia chiuso anche quello >adesso gi[usto<]
 BOI013	[sì]
 BOI013	(basta)
 BOI012	°c'è più niente°
