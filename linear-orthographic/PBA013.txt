@@ -427,7 +427,7 @@ BOI074	e mh
 BOI074	ho
 BOI074	tempo libero
 BOI074	e non ho tutto quello stress che magari mi si accumula da un ipoteti~
-BOI074	da un ipotetic~ ~o stress da lavoro proprio pesante diciamo che da quel punto di vista sono abbastanza
+BOI074	da un ipotetico stress da lavoro proprio pesante diciamo che da quel punto di vista sono abbastanza
 BOI074	tranquillo
 BOI074	l'unica cosa è saper riempire il tempo
 BOR018	mh
