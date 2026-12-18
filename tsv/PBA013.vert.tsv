@@ -11994,7 +11994,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1913-8	BOI074	1913	_	_	8	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1913-9	BOI074	1913	_	_	9	impazzando	impazzando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1913-10	BOI074	1913	_	_	10	impazzendo	impazzendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1913-11	BOI074	1913	_	_	11	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1913-11	BOI074	1913	_	_	11	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1913-12	BOI074	1913	_	_	12	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	End=3336.011	_	_	_	_
 1914-0	BOR018	1914	_	_	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=3336.958	_	_	_	_
 1914-1	BOR018	1914	_	_	1	niente	niente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
