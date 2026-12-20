@@ -1,5 +1,12 @@
 # Changelog
 
+## v4.2.0 (2026-12-20)
+
+### Highlights
+- Resolved split-word continuations (`Continues=<token_id>`, 10 cases) and updated the CSVW schema (`csv-metadata.json`).
+- Normalized `'sta` -> `sta` in PBA013.
+- Regenerated affected layered EAF and linear files.
+
 ## v4.1.0 (2026-12-04)
 
 ### Highlights
